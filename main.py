@@ -1,6 +1,6 @@
 import os
 
-# The elevator is not broken. Floor 9 keeps parking a shopping cart
+# The elevator is not broken. Floor 9 keeps leaving a shopping cart
 # in front of its doors, and the elevator reads that as a threat.
 LINE = (
     "I stopped between floors because Floor 9 keeps leaving a shopping "
